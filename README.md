@@ -28,7 +28,7 @@ The menu has **Overview**, **Sound**, and **Settings** tabs. Pair your buds in *
 
 ## Download
 
-The v1.0.0 release is being prepared. The links below will work after it is published.
+Download [Pixel Buds Manager v1.0.0](https://github.com/heyaaakash/pixel-buds-manager/releases/tag/v1.0.0).
 
 | Apple Silicon | Intel | Verification |
 | --- | --- | --- |
