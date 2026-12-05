@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a connection problem, wrong reading, or broken control.
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: App version, macOS version, and Mac chip
+      placeholder: v1.0.0, macOS 15.7, Apple M1
+    validations:
+      required: true
+  - type: input
+    id: earbuds
+    attributes:
+      label: Earbud model and firmware
+      placeholder: Pixel Buds Pro 2, firmware version
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Include the steps to reproduce and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshot or diagnostics
+      description: Remove serial numbers, Bluetooth addresses, and personal device names before sharing.
